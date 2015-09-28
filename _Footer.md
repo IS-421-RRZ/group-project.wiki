@@ -11,7 +11,8 @@ USER STORIES!
  -Email  
 
 
-2. To log in as an account owner, the user needs to provide:
+2. To log in as an account owner, the user needs to provide:  
+
 -username  
  
 -password  
