@@ -2,19 +2,46 @@ USER STORIES!
 
 1. To be an account owner the user needs to register:  
 
- -Username  
+ - Username  
   
- -Password  
+ - Password  
 
- -Re-enter password  
+ - Re-enter password  
 
- -Email  
+ - Email  
 
 
 2. To log in as an account owner, the user needs to provide:  
 
--username  
+ - username  
  
--password  
+ - password   
+ 
+3. To retrieve the user password, the user needs to provide:  
+
+ - Username  
+
+ - E-mail
+
+4. To retrieve the username, the user needs to provide:
+
+ - Password
+
+ - E-mail
 
 
+5. The admin can see a list of registered users:
+
+ - Username
+
+ - Password
+
+ - E-mail
+
+ - Role
+
+6. The admin has the ability to grant a registered user admin rights
+
+ - Admin
+
+ - User
