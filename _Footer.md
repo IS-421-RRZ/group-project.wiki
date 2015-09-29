@@ -30,11 +30,12 @@ USER STORIES!
  - E-mail
 
 5. To log in as an Admin, the Admin needs to provide:
+
  - Username
 
  - Password
 
-6. The admin can see a list of registered users:
+6. As an admin, I can see a list of registered users:
 
  - Username
 
@@ -44,7 +45,7 @@ USER STORIES!
 
  - Role
 
-7. The admin has the ability to grant a registered user admin rights
+7. As an admin, I have the ability to grant a registered user admin rights
 
  - Admin
 
