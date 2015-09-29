@@ -11,7 +11,7 @@ Users Table:
 
 - E-mail
 
-Users Table SQL CODE:
+**Users Table SQL:**
 
 CREATE table _Users_(
 
@@ -32,6 +32,9 @@ varchar(50) not null unique,
 | User_ID       | Username      |    Password    |   E-mail      |
 | ------------- | ------------- |  ------------- | ------------- |
 | Content Cell  | Content Cell  |  Content Cell  | Content Cell  |
+
+**Insert users SQL:**
+
 
 INSERT INTO Users (Username, Password, E-mail)
 
