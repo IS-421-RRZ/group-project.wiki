@@ -51,7 +51,7 @@ VALUES ('Test1','password1','Test1@aol.com');
 
 | User_ID       | First Name    |    Last Name   |   Username    | Password    | E-mail      |
 | ------------- | ------------- |  ------------- | ------------- |-------------|-------------|
-| 1             | Test          |  Test          | Test1         |password1    |Tes1@al.com  |
+| 1             | Test          |  Test          | Test1         |password1    |Tes1@aol.com  |
 
 
 
