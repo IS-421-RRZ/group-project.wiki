@@ -12,6 +12,6 @@ Wire frames for the Application!
 
 ![](https://web.njit.edu/~rv253/Admin%20Page.PNG)
 
-https://web.njit.edu/~rv253/Successful%20sign%20up.PNG
+![](https://web.njit.edu/~rv253/Successful%20sign%20up.PNG)
 
-https://web.njit.edu/~rv253/Login%20successful.PNG
+![](https://web.njit.edu/~rv253/Login%20successful.PNG)
