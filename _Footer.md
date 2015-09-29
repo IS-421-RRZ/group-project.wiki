@@ -1,6 +1,10 @@
 USER STORIES!
 
-1. To be an account owner the user needs to register:  
+1. To be an account owner the user needs to register: 
+
+ - First Name
+
+ - Last Name
 
  - Username  
   
@@ -9,6 +13,8 @@ USER STORIES!
  - Re-enter password  
 
  - Email  
+
+ - Re-Enter Email 
 
 
 2. To log in as an account owner, the user needs to provide:  
