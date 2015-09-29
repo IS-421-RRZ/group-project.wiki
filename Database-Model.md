@@ -1,5 +1,3 @@
-![](https://web.njit.edu/~rv253/DataModel.png)
-
 
 Users Table:
 
