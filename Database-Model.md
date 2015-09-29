@@ -1,11 +1,6 @@
 ![](https://web.njit.edu/~rv253/DataModel.png)
 
 
-| User_ID       | Username      |    User_ID     |   E-mail      |
-| ------------- | ------------- |  ------------- | ------------- |
-| Content Cell  | Content Cell  |  Content Cell  | Content Cell  |
-
-
 Users Table:
 
 - User_ID (Primary key)
@@ -33,4 +28,17 @@ E-mail
 varchar(50) not null unique,
 
 );
+
+| User_ID       | Username      |    Password    |   E-mail      |
+| ------------- | ------------- |  ------------- | ------------- |
+| Content Cell  | Content Cell  |  Content Cell  | Content Cell  |
+
+INSERT INTO Users (Username, Password, E-mail)
+
+VALUES ('Test1','password1','Test1@aol.com'); 
+
+| User_ID       | Username      |    Password    |   E-mail      |
+| ------------- | ------------- |  ------------- | ------------- |
+| 1             | Test1         |  password1     | Test1@aol.com |
+
 
