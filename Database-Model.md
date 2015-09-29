@@ -20,6 +20,12 @@ CREATE table _Users_(
 User_ID 
 intenger         primary key,
 
+First Name
+char(25) not null,
+
+Last Name
+char(25) not null,
+
 Username 
 varchar(25) not null,
 
