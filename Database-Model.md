@@ -44,7 +44,7 @@ varchar(50) not null unique,
 **Insert users SQL:**
 
 
-INSERT INTO Users (Username, Password, E-mail)
+INSERT INTO Users (First Name, Last Name, Username, Password, E-mail)
 
 VALUES ('Test1','password1','Test1@aol.com'); 
 
