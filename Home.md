@@ -5,4 +5,11 @@ Each user can create an their own user account. Each user can post playlists of 
 ### Who should use this?
 Anyone who create their own original music and wants to share it with there world, or anyone who enjoys listening to original songs by amateur artists.
 
+### Brief tech specs
+Framework: Laravel version 5.0
+Host Server: Apache
+Database Server: MySql
+Email Server: sendmail
+
+
 http://ekixzc.axshare.com/
