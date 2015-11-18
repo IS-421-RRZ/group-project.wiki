@@ -7,9 +7,13 @@ Anyone who create their own original music and wants to share it with there worl
 
 ### Brief tech specs
 Framework: Laravel version 5.0
+
 Host Server: Apache
+
 Database Server: MySql
+
 Email Server: sendmail
+
 
 
 http://ekixzc.axshare.com/
